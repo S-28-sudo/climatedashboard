@@ -1,0 +1,6 @@
+{
+  "name": "Climate Data Dashboard",
+  "description": "Interactive climate data dashboard with global temperature heatmap and time-series trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
